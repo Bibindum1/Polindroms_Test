@@ -1,11 +1,8 @@
-import string
-
-
 class StringUtils:
 
     VOWELS = 'aeiou'
 
-    def __init__(self):
+    def __init__(self, string=None):
         self.is_done = False
         if string is None:
             self.string = input('Введите строку')
@@ -25,13 +22,13 @@ class StringUtils:
 
         return clean_text == clean_text[::-1]
 
-    def count_vowels(cls, string):
+    def count_vowels(self, string):
         if not string:
             return 0
 
         count = 0
         for char in string.lower():
-            if char in cls.VOWELS:
+            if char in self.VOWELS:
                 count += 1
         return count
 
